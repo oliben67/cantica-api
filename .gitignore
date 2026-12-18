@@ -19,3 +19,4 @@ atlas-dev.db
 # VS Code settings and workspace files
 .vscode/
 .gitmodules
+.DS_Store
